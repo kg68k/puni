@@ -9,7 +9,7 @@ trap #1   ユーザ定義 (bgdrv, mpcm, natural, faldrv)
 trap #2   ユーザ定義 (pcm8*)
 trap #3   ユーザ定義 (zmusic, zmsc3, middrv)
 trap #4   ユーザ定義 (mxdrv, madrv, mld, mcdrv, mndrv)
-trap #5   ユーザ定義 (cdc, PIlib)
+trap #5   ユーザ定義 (PIlib, cdc)
 trap #6   ユーザ定義 (PIlib)
 trap #7   ユーザ定義 (EX-System)
 

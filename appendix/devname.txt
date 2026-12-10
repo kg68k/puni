@@ -156,6 +156,12 @@ HIMEM///  HIMEM.SYS
 INTSW*/-  INTSWDRV.X
           バックグラウンド処理有効時の NMI スイッチ有効化。無効デバイス名。
 
+*JLCD110  JLCDDRV.x
+          白窓君。無効デバイス名。
+
+*JLCV000  JLCDV.x
+          白窓君のサンプル。無効デバイス名。
+
 JMOUSE*/  JOYMOUSE.X
           JOYDRV3.X マウス拡張。無効デバイス名。
 
